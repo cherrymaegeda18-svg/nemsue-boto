@@ -1,1 +1,1 @@
-web: python manage.py migrate && gunicorn eboto.wsgi:application
+web: python manage.py migrate && python manage.py collectstatic --noinput && gunicorn eboto.wsgi:application
