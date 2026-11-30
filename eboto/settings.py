@@ -85,3 +85,7 @@ CSRF_COOKIE_SECURE = not DEBUG
 SECURE_SSL_REDIRECT = os.environ.get(
     "DJANGO_SECURE_SSL_REDIRECT", "0" if DEBUG else "1"
 ).lower() in {"1", "true", "yes"}
+CSRF_TRUSTED_ORIGINS = [
+    "https://*.onrender.com",
+    "https://nemsue-boto.onrender.com",
+]
